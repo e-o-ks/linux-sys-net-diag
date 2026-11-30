@@ -50,7 +50,7 @@ sudo apt install iproute2 iputils-ping procps
 
 ```bash
 # 1. Récupérer le projet
-git clone https://github.com/<ton-pseudo>/linux-sys-net-diag.git
+git clone https://github.com/e-o-ks/linux-sys-net-diag.git
 cd linux-sys-net-diag
 
 # 2. Rendre le script exécutable (à faire une seule fois)
