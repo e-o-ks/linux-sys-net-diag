@@ -1,0 +1,2 @@
+# Les rapports générés sont propres à chaque machine : on ne les publie pas
+logs/*.log

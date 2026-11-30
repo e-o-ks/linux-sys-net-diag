@@ -1,0 +1,71 @@
+============================================================
+   DIAGNOSTIC SYSTÈME ET RÉSEAU - linux-sys-net-diag
+============================================================
+  Date                 : 30/11/2026 14:32:05
+  Utilisateur          : root
+
+1. INFORMATIONS SYSTÈME
+------------------------------------------------------------
+  Nom de la machine    : pc-bts-ciel
+  Système (OS)         : Ubuntu 22.04.5 LTS
+  Noyau (kernel)       : 5.15.0-125-generic
+  Architecture         : x86_64
+  Uptime               : 2 j 4 h 17 min
+  Démarrée le          : 2026-11-28 10:15:42
+
+2. UTILISATION DU CPU
+------------------------------------------------------------
+  Processeur           : 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz
+  Cœurs logiques       : 8
+  Charge moyenne       : 0.42 0.58 0.61  (1 / 5 / 15 min)
+  CPU                [#-------------------]   7%  (mesuré sur 1 seconde)
+
+3. MÉMOIRE RAM
+------------------------------------------------------------
+  RAM                [############--------]  61%  (4831 Mo utilisés sur 7843 Mo, 3012 Mo disponibles)
+  Swap                 : 312 Mo utilisés sur 2047 Mo
+
+4. ESPACE DISQUE (alerte au-delà de 80 %)
+------------------------------------------------------------
+  /                  [########------------]  44%  (41G utilisés sur 98G, 52G libres)
+  /boot/efi          [--------------------]   2%  (6.1M utilisés sur 511M, 505M libres)
+  /home              [##################--]  90%  (188G utilisés sur 220G, 21G libres)
+  [ALERTE]  /home à 90 % (seuil d'alerte : 80 %)
+
+5. INTERFACES RÉSEAU
+------------------------------------------------------------
+  INTERFACE        STATUT     ADRESSES
+  lo               UNKNOWN    127.0.0.1/8 ::1/128
+  enp3s0           DOWN      
+  wlp2s0           UP         192.168.1.42/24 fe80::7c1d:5aff:fe2e:91b3/64
+  docker0          DOWN       172.17.0.1/16
+
+  Adresse IP locale    : 192.168.1.42
+  Passerelle           : 192.168.1.1
+  Serveur(s) DNS       : 127.0.0.53
+
+6. TESTS DE CONNECTIVITÉ
+------------------------------------------------------------
+  [OK]      Passerelle par défaut (192.168.1.1) : joignable, latence moyenne 2.847 ms
+  [OK]      Internet (DNS Google) (8.8.8.8) : joignable, latence moyenne 14.392 ms
+  [OK]      Résolution DNS de google.com : 142.250.179.110
+
+  [INFO]    Connectivité complète : réseau local, Internet et DNS fonctionnent.
+
+7. PORTS TCP EN ÉCOUTE
+------------------------------------------------------------
+  PORT     ADRESSE                    PROCESSUS
+  22       0.0.0.0                    sshd
+  22       [::]                       sshd
+  53       127.0.0.53%lo              systemd-resolve
+  80       0.0.0.0                    nginx
+  631      127.0.0.1                  cupsd
+  631      [::1]                      cupsd
+  3306     127.0.0.1                  mysqld
+  33060    127.0.0.1                  mysqld
+
+  Total                : 8 port(s) en écoute
+
+RÉSUMÉ
+------------------------------------------------------------
+  1 problème(s) détecté(s) : voir les lignes [ALERTE] ci-dessus.
